@@ -1,0 +1,13 @@
+[build]
+  command = "echo 'No build command needed'"
+  publish = "admin"
+
+[[redirects]]
+  from = "/api/*"
+  to = "https://otrujjah.vercel.app/api/:splat"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
